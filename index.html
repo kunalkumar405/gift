@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#ffe6ec">
+    <meta name="description" content="A special interactive surprise made with all my heart for Ananya.">
+    <title>For My Dearest Ananya ❤️</title>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💖</text></svg>">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Dancing+Script:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Subtle Top Scroll Progress Bar -->
+    <div id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Ambient Floating Hearts -->
+    <div id="hearts-bg" aria-hidden="true"></div>
+
+    <!-- Floating Toast Notifications -->
+    <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Side Chapter Quick-Jump Dots (Desktop & Tablet) -->
+    <nav class="chapter-nav" id="chapter-nav" aria-label="Section navigation">
+        <a href="#hero" data-section="hero" title="Home" aria-label="Home"></a>
+        <a href="#envelope-section" data-section="envelope-section" title="Love Letter" aria-label="Love Letter"></a>
+        <a href="#gallery" data-section="gallery" title="Memories" aria-label="Memories"></a>
+        <a href="#reasons" data-section="reasons" title="Reasons" aria-label="Reasons"></a>
+        <a href="#open-when" data-section="open-when" title="Open When" aria-label="Open When"></a>
+        <a href="#love-booth" data-section="love-booth" title="Love Booth" aria-label="Love Booth"></a>
+        <a href="#countdown-section" data-section="countdown-section" title="Countdown" aria-label="Countdown"></a>
+        <a href="#future-plans" data-section="future-plans" title="Our Journey" aria-label="Our Journey"></a>
+        <a href="#proposal" data-section="proposal" title="Proposal" aria-label="Proposal"></a>
+        <a href="#final-surprise" data-section="final-surprise" title="Forever Vault" aria-label="Forever Vault"></a>
+    </nav>
+
+    <main>
+        <!-- =========================================
+             1. HERO SECTION
+             ========================================= -->
+        <section id="hero">
+            <div class="hero-bg"></div>
+            <div class="hero-overlay" aria-hidden="true"></div>
+            <div class="hero-sparkles" aria-hidden="true">
+                <span class="sparkle s1">✦</span>
+                <span class="sparkle s2">✧</span>
+                <span class="sparkle s3">✦</span>
+                <span class="sparkle s4">♡</span>
+                <span class="sparkle s5">✧</span>
+            </div>
+            <div class="hero-content">
+                <span class="hero-eyebrow"><i class="fa-solid fa-heart"></i> Crafted Just For You</span>
+                <h1 class="hero-heading">
+                    <span class="hero-title">Happy Birthday</span>
+                    <span class="hero-name">Ananya</span>
+                </h1>
+                <p class="hero-subtitle">Every moment with you is a beautiful dream come true.</p>
+                <button class="btn-primary" onclick="scrollToSection('envelope-section', event)">
+                    Shower Me With Love <i class="fa-solid fa-heart"></i>
+                </button>
+            </div>
+            <button class="scroll-cue" onclick="scrollToSection('envelope-section', event)"
+                aria-label="Scroll to love letter">
+                <span>Scroll to explore</span>
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+        </section>
+
+        <!-- =========================================
+             2. ENVELOPE SECTION
+             ========================================= -->
+        <section id="envelope-section">
+            <span class="section-pill reveal"><i class="fa-solid fa-music"></i> Opens with our song</span>
+            <h2 class="reveal">A Special Letter For You</h2>
+            <div class="envelope-wrapper reveal" id="envelope" role="button" tabindex="0"
+                aria-label="Open or close love letter envelope">
+                <div class="envelope">
+                    <div class="env-front"></div>
+                    <div class="env-letter">
+                        <p>For my forever person… <i class="fa-solid fa-heart"></i></p>
+                    </div>
+                    <div class="env-flap"></div>
+                    <div class="seal-ring" aria-hidden="true">
+                        <i class="fa-solid fa-heart heart-seal"></i>
+                    </div>
+                </div>
+            </div>
+            <p class="env-instructions reveal" id="env-instructions">Tap the seal to open letter &amp; music</p>
+        </section>
+
+        <!-- =========================================
+             3. LOVE NOTES NOTEBOOK
+             ========================================= -->
+        <section id="love-notes-section">
+            <div class="notebook-page reveal">
+                <div class="notebook-corner-stamp" aria-hidden="true">
+                    <i class="fa-solid fa-heart"></i>
+                    <span>With Love</span>
+                </div>
+                <div class="romantic-letter">
+                    <p class="letter-line">My Dearest Ananya,</p>
+                    <p class="letter-line">From the moment you came into my life, everything changed.</p>
+                    <p class="letter-line">You brought happiness, warmth, and meaning to every day.</p>
+                    <p class="letter-line">Your smile brightens my darkest moments, and your laugh is my favorite
+                        sound in the world.</p>
+                    <p class="letter-line">You are not just my love…</p>
+                    <p class="letter-line">you are my peace, my happiness, and my forever.</p>
+                    <div class="letter-divider" aria-hidden="true"><span></span><i class="fa-solid fa-heart"></i><span></span></div>
+                    <p class="letter-line signature">Forever yours ❤️</p>
+                </div>
+                <div class="letter-footer-action">
+                    <button class="btn-soft" onclick="scrollToSection('gallery', event)">
+                        See Your Memories <i class="fa-solid fa-arrow-down"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             4. CHILDHOOD MEMORIES POLAROID GALLERY
+             ========================================= -->
+        <section id="gallery">
+            <span class="section-pill reveal"><i class="fa-solid fa-images"></i> Tap any polaroid to flip</span>
+            <h2 class="reveal">Your Childhood Memories</h2>
+            <div class="gallery-grid reveal">
+                <div class="polaroid-flip" onclick="flipCard(this)" role="button" tabindex="0"
+                    aria-label="Flip Motki memory">
+                    <div class="polaroid-inner">
+                        <div class="polaroid-front">
+                            <span class="flip-hint-dot" aria-hidden="true"><i class="fa-solid fa-rotate"></i></span>
+                            <img src="images/ananya.gift.png" alt="Motki childhood memory" loading="lazy" decoding="async">
+                            <p>Motki</p>
+                        </div>
+                        <div class="polaroid-back">
+                            <i class="fa-solid fa-heart back-heart" aria-hidden="true"></i>
+                            <p>"That day will always stay in my heart forever. You looked so beautiful. ❤️"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="polaroid-flip" onclick="flipCard(this)" role="button" tabindex="0"
+                    aria-label="Flip Maggie memory">
+                    <div class="polaroid-inner">
+                        <div class="polaroid-front">
+                            <span class="flip-hint-dot" aria-hidden="true"><i class="fa-solid fa-rotate"></i></span>
+                            <img src="images/ananya.gift1.png" alt="Maggie childhood memory" loading="lazy" decoding="async">
+                            <p>Maggie</p>
+                        </div>
+                        <div class="polaroid-back">
+                            <i class="fa-solid fa-heart back-heart" aria-hidden="true"></i>
+                            <p>"Walking hand in hand as the sun went down... perfect. 🌅"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="polaroid-flip" onclick="flipCard(this)" role="button" tabindex="0"
+                    aria-label="Flip Kaju memory">
+                    <div class="polaroid-inner">
+                        <div class="polaroid-front">
+                            <span class="flip-hint-dot" aria-hidden="true"><i class="fa-solid fa-rotate"></i></span>
+                            <img src="images/ananya.gift2.png" alt="Kaju childhood memory" loading="lazy" decoding="async">
+                            <p>Kaju</p>
+                        </div>
+                        <div class="polaroid-back">
+                            <i class="fa-solid fa-heart back-heart" aria-hidden="true"></i>
+                            <p>"Your laugh is my absolute favorite sound in the world. 😊"</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="polaroid-flip" onclick="flipCard(this)" role="button" tabindex="0"
+                    aria-label="Flip Paddu memory">
+                    <div class="polaroid-inner">
+                        <div class="polaroid-front">
+                            <span class="flip-hint-dot" aria-hidden="true"><i class="fa-solid fa-rotate"></i></span>
+                            <img src="images/ananya.gift4.png" alt="Paddu childhood memory" loading="lazy" decoding="async">
+                            <p>Paddu</p>
+                        </div>
+                        <div class="polaroid-back">
+                            <i class="fa-solid fa-heart back-heart" aria-hidden="true"></i>
+                            <p>"No matter where we are, as long as I'm with you, I'm home. 🏡"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             5. REASONS WHY I LOVE YOU
+             ========================================= -->
+        <section id="reasons">
+            <span class="section-pill reveal" id="reason-counter">
+                <i class="fa-solid fa-heart"></i> Reason 0 of 30
+            </span>
+            <h2 class="reveal">Reasons Why I Love You</h2>
+            <div class="glass-card reason-card reveal" id="reason-card-container">
+                <span class="quote-mark quote-open" aria-hidden="true">“</span>
+                <p id="reason-text">Click the button to reveal my heart...</p>
+                <span class="quote-mark quote-close" aria-hidden="true">”</span>
+                <button class="reason-fav-btn" id="reason-fav-btn" onclick="toggleFavoriteReason()"
+                    title="Save this reason as a favorite" aria-label="Save favorite reason">
+                    <i class="fa-regular fa-heart" id="reason-fav-icon"></i>
+                    <span id="fav-count">0</span>
+                </button>
+                <div class="reason-progress-track" aria-hidden="true">
+                    <div class="reason-progress-fill" id="reason-progress-fill"></div>
+                </div>
+            </div>
+            <button class="btn-primary reveal" onclick="generateReason(event)">
+                <i class="fa-solid fa-wand-magic-sparkles"></i> Show Another Reason
+            </button>
+        </section>
+
+        <!-- =========================================
+             6. OPEN WHEN... CARDS
+             ========================================= -->
+        <section id="open-when">
+            <span class="section-pill reveal"><i class="fa-solid fa-envelope-open-text"></i> Sealed little promises</span>
+            <h2 class="reveal">Open When...</h2>
+            <div class="cards-grid reveal">
+                <div class="airmail-card" onclick="openWhenCard(this)" role="button" tabindex="0">
+                    <div class="airmail-inner">
+                        <div class="airmail-front">
+                            <div class="airmail-label">To: Ananya</div>
+                            <div class="airmail-stamp" aria-hidden="true">
+                                <i class="fa-solid fa-heart"></i>
+                                <span>LOVE</span>
+                            </div>
+                            <div class="airmail-postmark" aria-hidden="true">AIR<br>MAIL</div>
+                            <svg viewBox="0 0 24 24" width="54" height="54" stroke="currentColor" stroke-width="1.5"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round" class="card-svg">
+                                <path d="M20 16.2A4.5 4.5 0 0 0 17.5 8h-1.8A7 7 0 1 0 4 14.9"></path>
+                                <path d="M16 14v6"></path>
+                                <path d="M8 14v6"></path>
+                                <path d="M12 16v6"></path>
+                            </svg>
+                            <h3>You are sad</h3>
+                        </div>
+                        <div class="airmail-back airmail-letter">
+                            "Close your eyes and remember how tightly I hold you. You are never alone."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="airmail-card" onclick="openWhenCard(this)" role="button" tabindex="0">
+                    <div class="airmail-inner">
+                        <div class="airmail-front">
+                            <div class="airmail-label">To: Ananya</div>
+                            <div class="airmail-stamp" aria-hidden="true">
+                                <i class="fa-solid fa-heart"></i>
+                                <span>LOVE</span>
+                            </div>
+                            <div class="airmail-postmark" aria-hidden="true">AIR<br>MAIL</div>
+                            <svg viewBox="0 0 24 24" width="54" height="54" stroke="currentColor" stroke-width="1.5"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round" class="card-svg">
+                                <line x1="22" y1="2" x2="11" y2="13"></line>
+                                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                            </svg>
+                            <h3>You miss me</h3>
+                        </div>
+                        <div class="airmail-back airmail-letter">
+                            "Look up at the moon. We are sharing the exact same view right now."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="airmail-card" onclick="openWhenCard(this)" role="button" tabindex="0">
+                    <div class="airmail-inner">
+                        <div class="airmail-front">
+                            <div class="airmail-label">To: Ananya</div>
+                            <div class="airmail-stamp" aria-hidden="true">
+                                <i class="fa-solid fa-heart"></i>
+                                <span>LOVE</span>
+                            </div>
+                            <div class="airmail-postmark" aria-hidden="true">AIR<br>MAIL</div>
+                            <svg viewBox="0 0 24 24" width="54" height="54" stroke="currentColor" stroke-width="1.5"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round" class="card-svg">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                            <h3>You can't sleep</h3>
+                        </div>
+                        <div class="airmail-back airmail-letter">
+                            "Imagine me playing with your hair and whispering I love you. Relax your mind."
+                        </div>
+                    </div>
+                </div>
+
+                <div class="airmail-card" onclick="openWhenCard(this)" role="button" tabindex="0">
+                    <div class="airmail-inner">
+                        <div class="airmail-front">
+                            <div class="airmail-label">To: Ananya</div>
+                            <div class="airmail-stamp" aria-hidden="true">
+                                <i class="fa-solid fa-heart"></i>
+                                <span>LOVE</span>
+                            </div>
+                            <div class="airmail-postmark" aria-hidden="true">AIR<br>MAIL</div>
+                            <svg viewBox="0 0 24 24" width="54" height="54" stroke="currentColor" stroke-width="1.5"
+                                fill="none" stroke-linecap="round" stroke-linejoin="round" class="card-svg">
+                                <path
+                                    d="M12 3v3m0 12v3M3 12h3m12 0h3M4.9 4.9l2.1 2.1m10 10l2.1 2.1M4.9 19.1l2.1-2.1m10-10l2.1-2.1">
+                                </path>
+                                <circle cx="12" cy="12" r="4"></circle>
+                            </svg>
+                            <h3>You are happy</h3>
+                        </div>
+                        <div class="airmail-back airmail-letter">
+                            "I am so incredibly proud of you! Let's celebrate your beautiful smile!"
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             7. DELUXE LOVE BOOTH STUDIO 📸✨
+             ========================================= -->
+        <section id="love-booth">
+            <div class="booth-header reveal">
+                <span class="section-pill"><i class="fa-solid fa-camera-retro"></i> Deluxe Photo Studio</span>
+                <h2>Love Booth Studio ✨</h2>
+                <p class="booth-lead">Strike a pose, tune lighting &amp; filters, stamp resizable stickers, print a
+                    4-shot strip, and share your keepsake instantly!</p>
+            </div>
+
+            <div class="booth-cabinet reveal">
+                <!-- Twinkling Marquee Sign -->
+                <div class="booth-marquee" aria-hidden="true">
+                    <span class="marquee-bulb"></span>
+                    <span class="marquee-bulb"></span>
+                    <span class="marquee-bulb"></span>
+                    <div class="marquee-plate">
+                        <i class="fa-solid fa-heart"></i>
+                        <span>ANANYA'S LOVE BOOTH</span>
+                        <i class="fa-solid fa-heart"></i>
+                    </div>
+                    <span class="marquee-bulb"></span>
+                    <span class="marquee-bulb"></span>
+                    <span class="marquee-bulb"></span>
+                </div>
+
+                <!-- Mode Switcher & Status Bar -->
+                <div class="booth-topbar">
+                    <div class="booth-mode-switch" role="tablist" aria-label="Capture mode">
+                        <button class="mode-tab active" data-mode="single" onclick="setBoothMode('single')" role="tab"
+                            aria-selected="true">
+                            <i class="fa-regular fa-image"></i> Portrait
+                        </button>
+                        <button class="mode-tab" data-mode="strip" onclick="setBoothMode('strip')" role="tab"
+                            aria-selected="false">
+                            <i class="fa-solid fa-film"></i> 4-Shot Strip
+                        </button>
+                    </div>
+
+                    <div class="booth-status" id="booth-status">
+                        <span class="status-dot"></span>
+                        <span id="booth-status-text">Ready</span>
+                    </div>
+                </div>
+
+                <!-- Main Studio Grid: Stage + Control Deck -->
+                <div class="booth-workspace">
+                    <!-- LEFT: Viewfinder / Photo Output Stage -->
+                    <div class="booth-stage-col">
+                        <div class="booth-stage" id="booth-stage">
+                            <!-- Drop Zone Hint -->
+                            <div class="booth-drop-overlay" id="booth-drop-overlay" aria-hidden="true">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                                <span>Drop your favorite photo here</span>
+                            </div>
+
+                            <!-- Camera Flash Layer -->
+                            <div id="camera-flash" aria-hidden="true"></div>
+
+                            <!-- Countdown Overlay -->
+                            <div id="booth-countdown" aria-live="assertive"></div>
+
+                            <!-- 4-Shot Strip Progress Indicator -->
+                            <div class="strip-shot-badge" id="strip-shot-badge">Shot 1 / 4</div>
+
+                            <!-- Live Camera Viewfinder -->
+                            <video id="video-preview" autoplay muted playsinline></video>
+
+                            <!-- Live Frame Overlay (visible when camera is active) -->
+                            <div id="live-frame-overlay" aria-hidden="true"></div>
+
+                            <!-- Final Rendered Canvas -->
+                            <canvas id="canvas-output"></canvas>
+
+                            <!-- Interactive Draggable Stickers Layer -->
+                            <div id="sticker-layer" aria-label="Placed stickers"></div>
+
+                            <!-- Empty / Idle Placeholder -->
+                            <div id="camera-placeholder">
+                                <div class="placeholder-icon-ring">
+                                    <i class="fa-solid fa-camera-retro"></i>
+                                </div>
+                                <h3>Step Inside the Booth</h3>
+                                <p>Open your camera, drop/upload a photo, or try a sweet memory right away.</p>
+                                <div class="placeholder-actions">
+                                    <button class="booth-btn booth-btn-primary" onclick="startCamera()">
+                                        <i class="fa-solid fa-video"></i> Open Camera
+                                    </button>
+                                    <button class="booth-btn booth-btn-light"
+                                        onclick="document.getElementById('upload-photo').click()">
+                                        <i class="fa-solid fa-upload"></i> Upload
+                                    </button>
+                                    <button class="booth-btn booth-btn-gold" onclick="loadSampleMemory()">
+                                        <i class="fa-solid fa-wand-magic-sparkles"></i> Try Sample
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Developing Polaroid Curtain -->
+                            <div class="developing-badge" id="developing-badge">
+                                <i class="fa-solid fa-wand-magic-sparkles"></i> Developing memory...
+                            </div>
+                        </div>
+
+                        <!-- Inline Camera Status / Error Notice -->
+                        <div class="booth-notice" id="booth-notice" role="alert"></div>
+
+                        <!-- Primary Shutter Controls Bar -->
+                        <div class="booth-shutter-bar">
+                            <button class="booth-icon-btn" id="btn-toggle-camera" onclick="toggleCamera()"
+                                title="Start or Stop Camera">
+                                <i class="fa-solid fa-video"></i>
+                                <span id="cam-btn-label">Camera</span>
+                            </button>
+
+                            <button class="booth-icon-btn" id="btn-timer" onclick="cycleTimer()"
+                                title="Change countdown timer">
+                                <i class="fa-solid fa-stopwatch"></i>
+                                <span id="timer-label">3s</span>
+                            </button>
+
+                            <!-- Giant Shutter Button -->
+                            <button class="shutter-btn" id="btn-snap" onclick="handleSnap()" title="Take Photo"
+                                aria-label="Capture photo">
+                                <span class="shutter-inner">
+                                    <i class="fa-solid fa-camera"></i>
+                                </span>
+                            </button>
+
+                            <button class="booth-icon-btn" id="btn-mirror" onclick="toggleMirror()"
+                                title="Mirror camera preview">
+                                <i class="fa-solid fa-right-left"></i>
+                                <span>Mirror</span>
+                            </button>
+
+                            <button class="booth-icon-btn" onclick="document.getElementById('upload-photo').click()"
+                                title="Upload photo(s)">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                                <span>Upload</span>
+                            </button>
+
+                            <input type="file" id="upload-photo" accept="image/*" multiple
+                                onchange="handleFileUpload(event)" hidden>
+                        </div>
+
+                        <!-- Result Quick Actions (visible once photo exists) -->
+                        <div class="booth-export-bar" id="booth-export-bar">
+                            <button class="booth-btn booth-btn-primary" onclick="downloadPhoto()">
+                                <i class="fa-solid fa-download"></i> Save
+                            </button>
+                            <button class="booth-btn booth-btn-gold" onclick="sharePhoto()">
+                                <i class="fa-solid fa-share-nodes"></i> Share
+                            </button>
+                            <button class="booth-btn booth-btn-light" onclick="copyPhotoToClipboard()">
+                                <i class="fa-regular fa-copy"></i> Copy
+                            </button>
+                            <button class="booth-btn booth-btn-light" onclick="retakePhoto()">
+                                <i class="fa-solid fa-rotate-left"></i> Retake
+                            </button>
+                            <button class="booth-btn booth-btn-danger" onclick="clearBooth()" aria-label="Clear booth">
+                                <i class="fa-regular fa-trash-can"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- RIGHT: Creative Studio Control Deck -->
+                    <div class="booth-controls-col">
+                        <!-- Tabs inside Control Deck -->
+                        <div class="deck-tabs" role="tablist">
+                            <button class="deck-tab active" data-tab="frames" onclick="switchDeckTab('frames')">
+                                <i class="fa-solid fa-border-all"></i> Frames
+                            </button>
+                            <button class="deck-tab" data-tab="filters" onclick="switchDeckTab('filters')">
+                                <i class="fa-solid fa-sliders"></i> Tone
+                            </button>
+                            <button class="deck-tab" data-tab="stickers" onclick="switchDeckTab('stickers')">
+                                <i class="fa-regular fa-face-smile-wink"></i> Stickers
+                            </button>
+                            <button class="deck-tab" data-tab="text" onclick="switchDeckTab('text')">
+                                <i class="fa-solid fa-pen-fancy"></i> Note
+                            </button>
+                        </div>
+
+                        <!-- Panel 1: Frames -->
+                        <div class="deck-panel active" id="panel-frames">
+                            <p class="deck-hint">Choose your keepsake border (8 studio frames)</p>
+                            <div class="frame-grid" id="frame-grid">
+                                <button class="frame-option active" data-frame="roses" onclick="selectFrame('roses')">
+                                    <span class="frame-swatch swatch-roses"></span>
+                                    <span>Roses</span>
+                                </button>
+                                <button class="frame-option" data-frame="polaroid" onclick="selectFrame('polaroid')">
+                                    <span class="frame-swatch swatch-polaroid"></span>
+                                    <span>Polaroid</span>
+                                </button>
+                                <button class="frame-option" data-frame="valentine" onclick="selectFrame('valentine')">
+                                    <span class="frame-swatch swatch-valentine"></span>
+                                    <span>Crimson</span>
+                                </button>
+                                <button class="frame-option" data-frame="blossom" onclick="selectFrame('blossom')">
+                                    <span class="frame-swatch swatch-blossom"></span>
+                                    <span>Blossom</span>
+                                </button>
+                                <button class="frame-option" data-frame="lace" onclick="selectFrame('lace')">
+                                    <span class="frame-swatch swatch-lace"></span>
+                                    <span>Sweetheart</span>
+                                </button>
+                                <button class="frame-option" data-frame="noir" onclick="selectFrame('noir')">
+                                    <span class="frame-swatch swatch-noir"></span>
+                                    <span>Noir Gold</span>
+                                </button>
+                                <button class="frame-option" data-frame="film" onclick="selectFrame('film')">
+                                    <span class="frame-swatch swatch-film"></span>
+                                    <span>Vintage</span>
+                                </button>
+                                <button class="frame-option" data-frame="none" onclick="selectFrame('none')">
+                                    <span class="frame-swatch swatch-none"></span>
+                                    <span>Clean</span>
+                                </button>
+                            </div>
+
+                            <div class="deck-sub-group" id="strip-theme-group">
+                                <p class="deck-hint">Photo Strip Paper Color</p>
+                                <div class="swatch-row">
+                                    <button class="paper-swatch active" data-paper="#fff6f8"
+                                        style="background:#fff6f8" onclick="selectPaperColor('#fff6f8', this)"
+                                        title="Blush Cream"></button>
+                                    <button class="paper-swatch" data-paper="#ffffff" style="background:#ffffff"
+                                        onclick="selectPaperColor('#ffffff', this)" title="Classic White"></button>
+                                    <button class="paper-swatch" data-paper="#241319" style="background:#241319"
+                                        onclick="selectPaperColor('#241319', this)" title="Midnight Velvet"></button>
+                                    <button class="paper-swatch" data-paper="#f9e6d8" style="background:#f9e6d8"
+                                        onclick="selectPaperColor('#f9e6d8', this)" title="Warm Vintage"></button>
+                                    <button class="paper-swatch" data-paper="#ffe0eb" style="background:#ffe0eb"
+                                        onclick="selectPaperColor('#ffe0eb', this)" title="Rose Petal"></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Panel 2: Filters & Fine-Tune -->
+                        <div class="deck-panel" id="panel-filters">
+                            <p class="deck-hint">Pick a mood filter &amp; fine-tune light</p>
+                            <div class="filter-grid">
+                                <button class="filter-chip active" data-filter="rosy" onclick="selectFilter('rosy')">
+                                    <span class="filter-dot"
+                                        style="background:linear-gradient(135deg,#ffd1dc,#ff7597)"></span>
+                                    Rose Glow
+                                </button>
+                                <button class="filter-chip" data-filter="champagne"
+                                    onclick="selectFilter('champagne')">
+                                    <span class="filter-dot"
+                                        style="background:linear-gradient(135deg,#fef3c7,#f9a8d4)"></span>
+                                    Champagne
+                                </button>
+                                <button class="filter-chip" data-filter="dream" onclick="selectFilter('dream')">
+                                    <span class="filter-dot"
+                                        style="background:linear-gradient(135deg,#fde6f3,#d8b4fe)"></span>
+                                    Soft Dream
+                                </button>
+                                <button class="filter-chip" data-filter="sunset" onclick="selectFilter('sunset')">
+                                    <span class="filter-dot"
+                                        style="background:linear-gradient(135deg,#fed7aa,#fb7185)"></span>
+                                    Golden Hour
+                                </button>
+                                <button class="filter-chip" data-filter="vintage" onclick="selectFilter('vintage')">
+                                    <span class="filter-dot"
+                                        style="background:linear-gradient(135deg,#d6c2a1,#8d6e63)"></span>
+                                    Vintage Film
+                                </button>
+                                <button class="filter-chip" data-filter="bw" onclick="selectFilter('bw')">
+                                    <span class="filter-dot"
+                                        style="background:linear-gradient(135deg,#f3f4f6,#1f2937)"></span>
+                                    B&amp;W Classic
+                                </button>
+                                <button class="filter-chip" data-filter="none" onclick="selectFilter('none')">
+                                    <span class="filter-dot"
+                                        style="background:linear-gradient(135deg,#e5e7eb,#9ca3af)"></span>
+                                    Natural
+                                </button>
+                            </div>
+
+                            <div class="deck-sub-group slider-group">
+                                <label class="slider-row">
+                                    <span>Brightness <strong id="val-brightness">100%</strong></span>
+                                    <input type="range" id="range-brightness" min="75" max="135" value="100"
+                                        oninput="updateToneSliders()">
+                                </label>
+                                <label class="slider-row">
+                                    <span>Warmth <strong id="val-warmth">0%</strong></span>
+                                    <input type="range" id="range-warmth" min="0" max="50" value="0"
+                                        oninput="updateToneSliders()">
+                                </label>
+                                <label class="toggle-row" style="margin-top:6px;">
+                                    <span><i class="fa-solid fa-wand-magic-sparkles"
+                                            style="color:var(--primary-pink);margin-right:6px"></i>Soft Beauty Glow</span>
+                                    <input type="checkbox" id="beauty-toggle" checked onchange="renderBoothOutput()">
+                                    <span class="toggle-pill"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Panel 3: Interactive Stickers -->
+                        <div class="deck-panel" id="panel-stickers">
+                            <p class="deck-hint">Tap to stamp • Drag to place • Select to resize or rotate</p>
+                            <div class="sticker-tray">
+                                <button class="sticker-pick" onclick="addSticker('❤️')">❤️</button>
+                                <button class="sticker-pick" onclick="addSticker('💕')">💕</button>
+                                <button class="sticker-pick" onclick="addSticker('🌹')">🌹</button>
+                                <button class="sticker-pick" onclick="addSticker('✨')">✨</button>
+                                <button class="sticker-pick" onclick="addSticker('😘')">😘</button>
+                                <button class="sticker-pick" onclick="addSticker('👑')">👑</button>
+                                <button class="sticker-pick" onclick="addSticker('🎀')">🎀</button>
+                                <button class="sticker-pick" onclick="addSticker('🦋')">🦋</button>
+                                <button class="sticker-pick" onclick="addSticker('💍')">💍</button>
+                                <button class="sticker-pick" onclick="addSticker('🥰')">🥰</button>
+                                <button class="sticker-pick sticker-pick-word"
+                                    onclick="addSticker('Forever 💕', true)">Forever</button>
+                                <button class="sticker-pick sticker-pick-word"
+                                    onclick="addSticker('Cutie ✨', true)">Cutie</button>
+                                <button class="sticker-pick sticker-pick-word"
+                                    onclick="addSticker('Mine 💍', true)">Mine</button>
+                            </div>
+
+                            <!-- Selected Sticker Transform Controls -->
+                            <div class="sticker-toolbar" id="sticker-toolbar">
+                                <span class="toolbar-label" id="toolbar-label">Tap a placed sticker to edit</span>
+                                <div class="toolbar-btns">
+                                    <button class="mini-tool-btn" onclick="transformSelectedSticker(-0.15, 0)"
+                                        title="Smaller" aria-label="Make sticker smaller">
+                                        <i class="fa-solid fa-minus"></i>
+                                    </button>
+                                    <button class="mini-tool-btn" onclick="transformSelectedSticker(0.15, 0)"
+                                        title="Larger" aria-label="Make sticker larger">
+                                        <i class="fa-solid fa-plus"></i>
+                                    </button>
+                                    <button class="mini-tool-btn" onclick="transformSelectedSticker(0, -15)"
+                                        title="Rotate left" aria-label="Rotate sticker left">
+                                        <i class="fa-solid fa-rotate-left"></i>
+                                    </button>
+                                    <button class="mini-tool-btn" onclick="transformSelectedSticker(0, 15)"
+                                        title="Rotate right" aria-label="Rotate sticker right">
+                                        <i class="fa-solid fa-rotate-right"></i>
+                                    </button>
+                                    <button class="mini-tool-btn mini-tool-del" onclick="deleteSelectedSticker()"
+                                        title="Remove sticker" aria-label="Delete selected sticker">
+                                        <i class="fa-regular fa-trash-can"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div style="display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;">
+                                <button class="booth-btn booth-btn-light booth-btn-sm" onclick="clearStickers()">
+                                    <i class="fa-solid fa-eraser"></i> Clear All
+                                </button>
+                                <button class="booth-btn booth-btn-light booth-btn-sm" onclick="loadSampleMemory()">
+                                    <i class="fa-solid fa-images"></i> Load Sample Photo
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Panel 4: Custom Caption & Date -->
+                        <div class="deck-panel" id="panel-text">
+                            <p class="deck-hint">Personalize your keepsake message</p>
+                            <label class="booth-field-label" for="booth-caption">Caption</label>
+                            <input type="text" id="booth-caption" class="booth-input" maxlength="42"
+                                value="Forever Yours, Ananya ❤️" placeholder="Write a sweet caption..."
+                                oninput="renderBoothOutput()">
+
+                            <div class="deck-sub-group">
+                                <label class="toggle-row">
+                                    <span>Include Date Stamp</span>
+                                    <input type="checkbox" id="date-toggle" checked onchange="renderBoothOutput()">
+                                    <span class="toggle-pill"></span>
+                                </label>
+                                <label class="toggle-row" style="margin-top:10px;">
+                                    <span>Cute Heart Cut-Line (Strip)</span>
+                                    <input type="checkbox" id="cutline-toggle" checked onchange="renderBoothOutput()">
+                                    <span class="toggle-pill"></span>
+                                </label>
+                            </div>
+
+                            <div class="deck-sub-group">
+                                <p class="deck-hint">Quick Captions</p>
+                                <div class="caption-chips">
+                                    <button class="caption-chip"
+                                        onclick="setQuickCaption('Forever Yours, Ananya ❤️')">Forever Yours</button>
+                                    <button class="caption-chip"
+                                        onclick="setQuickCaption('Happy Birthday Cutie 🎂')">Happy Birthday</button>
+                                    <button class="caption-chip"
+                                        onclick="setQuickCaption('My Favorite Person 💕')">My Favorite</button>
+                                    <button class="caption-chip"
+                                        onclick="setQuickCaption('Us Against The World ✨')">Us Forever</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Flip Camera Helper (mobile only when camera running) -->
+                        <button class="booth-btn booth-btn-light switch-cam-btn" id="btn-switch-cam"
+                            onclick="switchCameraFacing()">
+                            <i class="fa-solid fa-camera-rotate"></i> Switch Front / Back Camera
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Session Photo Reel / Keepsake Gallery -->
+                <div class="booth-reel-wrap" id="booth-reel-wrap">
+                    <div class="reel-header">
+                        <span><i class="fa-solid fa-film"></i> Your Session Keepsakes (<span
+                                id="reel-count">0</span>)</span>
+                        <button class="reel-clear-btn" onclick="clearReel()">Clear Reel</button>
+                    </div>
+                    <div class="booth-reel" id="booth-reel"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             8. COUNTDOWN SECTION
+             ========================================= -->
+        <section id="countdown-section">
+            <span class="section-pill reveal"><i class="fa-solid fa-cake-candles"></i> April 1st Magic</span>
+            <h2 class="reveal">Countdown to Your Birthday</h2>
+            <div class="countdown-container reveal" id="countdown-display">
+                <div class="countdown-tile">
+                    <span class="cd-num" id="cd-days">00</span>
+                    <span class="cd-label">Days</span>
+                </div>
+                <div class="countdown-tile">
+                    <span class="cd-num" id="cd-hours">00</span>
+                    <span class="cd-label">Hours</span>
+                </div>
+                <div class="countdown-tile">
+                    <span class="cd-num" id="cd-mins">00</span>
+                    <span class="cd-label">Minutes</span>
+                </div>
+                <div class="countdown-tile">
+                    <span class="cd-num" id="cd-secs">00</span>
+                    <span class="cd-label">Seconds</span>
+                </div>
+            </div>
+            <p class="countdown-message reveal" id="countdown-message"></p>
+        </section>
+
+        <!-- =========================================
+             9. OUR FUTURE PLANS: THE LOVE EXPRESS TRAIN JOURNEY
+             ========================================= -->
+        <section id="future-plans">
+            <div class="train-section-header reveal">
+                <span class="train-ticket-badge"><i class="fa-solid fa-ticket"></i> LOVE EXPRESS • TICKET NO.
+                    #2026-FOREVER</span>
+                <h2 class="train-main-title">Our Journey of Love 🚂</h2>
+                <p class="train-subtitle">Scroll down to ride our lifetime train through romantic milestones &amp; sweet
+                    future dreams</p>
+                <div class="train-journey-stats">
+                    <div class="stat-pill"><i class="fa-solid fa-compass"></i> Route: Love Story</div>
+                    <div class="stat-pill"><i class="fa-solid fa-heart"></i> Destination: Forever &amp; Always</div>
+                    <div class="stat-pill"><i class="fa-solid fa-user-group"></i> Passengers: Ananya &amp; Me</div>
+                </div>
+            </div>
+
+            <div class="train-journey-track-container" id="train-journey">
+                <div class="railway-track-line" id="railway-track">
+                    <div class="rail-iron rail-left"></div>
+                    <div class="rail-sleepers-pattern"></div>
+                    <div class="rail-iron rail-right"></div>
+                    <div class="rail-glow-trail" id="track-progress"></div>
+
+                    <div class="moving-train" id="moving-train" title="Love Express Train - Click to toot!"
+                        onclick="playTrainWhistle()">
+                        <div class="train-smoke-generator">
+                            <span class="smoke-puff puff-1">❤️</span>
+                            <span class="smoke-puff puff-2">💨</span>
+                            <span class="smoke-puff puff-3">✨</span>
+                        </div>
+                        <div class="train-locomotive-body">
+                            <div class="train-headlight-lamp"></div>
+                            <div class="train-funnel-chimney"></div>
+                            <div class="train-boiler">
+                                <span class="train-badge-text">LOVE</span>
+                            </div>
+                            <div class="train-cabin-box">
+                                <div class="cabin-window">💑</div>
+                            </div>
+                            <div class="train-wheels-base">
+                                <div class="chassis-wheel wheel-1"></div>
+                                <div class="chassis-wheel wheel-2"></div>
+                                <div class="chassis-wheel wheel-3"></div>
+                            </div>
+                        </div>
+                        <div class="headlight-beam-glow"></div>
+                    </div>
+                </div>
+
+                <div class="stations-journey-list">
+                    <div class="station-stop station-left" id="station-1" data-station="1">
+                        <div class="station-rail-connector">
+                            <div class="station-signal-lamp"></div>
+                            <div class="station-platform-beacon"><i class="fa-solid fa-train"></i></div>
+                        </div>
+                        <div class="station-card glass-card" onclick="travelToStation(1)">
+                            <div class="station-board">
+                                <span class="station-num">STATION 01</span>
+                                <span class="platform-indicator"><i class="fa-solid fa-location-dot"></i> Sunset Point
+                                    Halt</span>
+                            </div>
+                            <div class="station-content-box">
+                                <div class="station-icon-avatar sunset-theme"><i class="fa-solid fa-cloud-sun"></i>
+                                </div>
+                                <div class="station-text-details">
+                                    <h3>Watching Sunset Together</h3>
+                                    <p>Finding that perfect quiet hilltop or lakeside spot, wrapping my arms around you
+                                        as the golden twilight paints the sky in shades of rose.</p>
+                                    <div class="station-meta-tags">
+                                        <span class="meta-tag"><i class="fa-solid fa-heart"></i> Golden Hours</span>
+                                        <span class="meta-tag"><i class="fa-solid fa-clock"></i> Warm Hugs</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="station-stop station-right" id="station-2" data-station="2">
+                        <div class="station-rail-connector">
+                            <div class="station-signal-lamp"></div>
+                            <div class="station-platform-beacon"><i class="fa-solid fa-train"></i></div>
+                        </div>
+                        <div class="station-card glass-card" onclick="travelToStation(2)">
+                            <div class="station-board">
+                                <span class="station-num">STATION 02</span>
+                                <span class="platform-indicator"><i class="fa-solid fa-location-dot"></i> Starlight
+                                    Junction</span>
+                            </div>
+                            <div class="station-content-box">
+                                <div class="station-icon-avatar moon-theme"><i class="fa-solid fa-moon"></i></div>
+                                <div class="station-text-details">
+                                    <h3>Late Night Heart-to-Hearts</h3>
+                                    <p>Sharing our deepest thoughts, laughing at silly secrets at 2 AM, and falling
+                                        asleep to the sweet comfort of each other's voices.</p>
+                                    <div class="station-meta-tags">
+                                        <span class="meta-tag"><i class="fa-solid fa-star"></i> Midnight Whispers</span>
+                                        <span class="meta-tag"><i class="fa-solid fa-shield-heart"></i> Pure
+                                            Comfort</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="station-stop station-left" id="station-3" data-station="3">
+                        <div class="station-rail-connector">
+                            <div class="station-signal-lamp"></div>
+                            <div class="station-platform-beacon"><i class="fa-solid fa-train"></i></div>
+                        </div>
+                        <div class="station-card glass-card" onclick="travelToStation(3)">
+                            <div class="station-board">
+                                <span class="station-num">STATION 03</span>
+                                <span class="platform-indicator"><i class="fa-solid fa-location-dot"></i> Wanderlust
+                                    Terminal</span>
+                            </div>
+                            <div class="station-content-box">
+                                <div class="station-icon-avatar road-theme"><i class="fa-solid fa-car-side"></i></div>
+                                <div class="station-text-details">
+                                    <h3>Endless Long Road Trips</h3>
+                                    <p>Singing our favorite romantic songs at top volume, windows rolled all the way
+                                        down, the cool breeze dancing in your hair across winding highways.</p>
+                                    <div class="station-meta-tags">
+                                        <span class="meta-tag"><i class="fa-solid fa-music"></i> Car Karaoke</span>
+                                        <span class="meta-tag"><i class="fa-solid fa-mountain"></i> Miles of Love</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="station-stop station-right" id="station-4" data-station="4">
+                        <div class="station-rail-connector">
+                            <div class="station-signal-lamp"></div>
+                            <div class="station-platform-beacon"><i class="fa-solid fa-train"></i></div>
+                        </div>
+                        <div class="station-card glass-card" onclick="travelToStation(4)">
+                            <div class="station-board">
+                                <span class="station-num">STATION 04</span>
+                                <span class="platform-indicator"><i class="fa-solid fa-location-dot"></i> Cozy Kitchen
+                                    Halt</span>
+                            </div>
+                            <div class="station-content-box">
+                                <div class="station-icon-avatar kitchen-theme"><i class="fa-solid fa-utensils"></i>
+                                </div>
+                                <div class="station-text-details">
+                                    <h3>Cooking &amp; Sweet Kitchen Chaos</h3>
+                                    <p>Trying out delicious new recipes, playful flour fights, slow dancing while the
+                                        pasta boils, and feeding you the very first bite with a smile.</p>
+                                    <div class="station-meta-tags">
+                                        <span class="meta-tag"><i class="fa-solid fa-cookie-bite"></i> Sweet
+                                            Chaos</span>
+                                        <span class="meta-tag"><i class="fa-solid fa-fire-burner"></i> Secret
+                                            Ingredient: Us</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="station-stop station-left" id="station-5" data-station="5">
+                        <div class="station-rail-connector">
+                            <div class="station-signal-lamp"></div>
+                            <div class="station-platform-beacon"><i class="fa-solid fa-train"></i></div>
+                        </div>
+                        <div class="station-card glass-card" onclick="travelToStation(5)">
+                            <div class="station-board">
+                                <span class="station-num">STATION 05</span>
+                                <span class="platform-indicator"><i class="fa-solid fa-location-dot"></i> Celebration
+                                    Central</span>
+                            </div>
+                            <div class="station-content-box">
+                                <div class="station-icon-avatar cake-theme"><i class="fa-solid fa-cake-candles"></i>
+                                </div>
+                                <div class="station-text-details">
+                                    <h3>Celebrating Every Birthday</h3>
+                                    <p>Making every April 1st and every special day magical. Midnight surprises,
+                                        thoughtful presents, sweet cake smashes, and showering you with pure joy.</p>
+                                    <div class="station-meta-tags">
+                                        <span class="meta-tag"><i class="fa-solid fa-gift"></i> Midnight Cake</span>
+                                        <span class="meta-tag"><i class="fa-solid fa-star"></i> Endless Smiles</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="station-stop station-right" id="station-6" data-station="6">
+                        <div class="station-rail-connector">
+                            <div class="station-signal-lamp"></div>
+                            <div class="station-platform-beacon"><i class="fa-solid fa-train"></i></div>
+                        </div>
+                        <div class="station-card glass-card station-destination-card" onclick="travelToStation(6)">
+                            <div class="station-board grand-terminal-board">
+                                <span class="station-num">GRAND TERMINAL</span>
+                                <span class="platform-indicator"><i class="fa-solid fa-ring"></i> Forever &amp;
+                                    Always</span>
+                            </div>
+                            <div class="station-content-box">
+                                <div class="station-icon-avatar home-theme"><i class="fa-solid fa-house-chimney"></i>
+                                </div>
+                                <div class="station-text-details">
+                                    <h3>Building Our Dream Life</h3>
+                                    <p>A cozy house filled with our laughter, warm blankets, sweet morning tea, endless
+                                        love, and growing delightfully old holding the same hands.</p>
+                                    <div class="station-meta-tags">
+                                        <span class="meta-tag"><i class="fa-solid fa-infinity"></i> Our Forever
+                                            Home</span>
+                                        <span class="meta-tag"><i class="fa-solid fa-heart-pulse"></i> Eternity With
+                                            You</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+             10. WILL YOU LOVE ME / PROPOSAL SECTION
+             ========================================= -->
+        <section id="proposal" class="clean-section">
+            <div id="proposal-state">
+                <span class="proposal-eyebrow">A Question Straight From My Heart 💌</span>
+                <h2 class="script-heading">Will You Love Me Forever? <span class="emoji">🌹</span></h2>
+                <p class="proposal-sub-intro">Will you be my Valentine today, tomorrow, and every single moment after?
+                    💕</p>
+
+                <div class="gif-card" id="question-gif-card">
+                    <img src="Gif/image copy.gif" alt="Bubu Dudu Asking With Big Eyes" class="main-reaction-gif"
+                        id="pleading-gif" loading="lazy" decoding="async">
+                </div>
+
+                <div class="proposal-interactive-zone" id="proposal-zone">
+                    <div class="proposal-buttons" id="proposal-buttons-container">
+                        <button class="btn-yes pulse-heart" id="btn-yes" onclick="acceptProposal(event)">
+                            <i class="fa-solid fa-heart"></i> Yes! Always 💖
+                        </button>
+                        <button class="btn-no" id="btn-no" onclick="handleNoClick(event)">
+                            No 🥺
+                        </button>
+                    </div>
+                    <p class="dodge-hint" id="dodge-hint">Hint: "No" button loves to run away! Try hovering over it...
+                        😜</p>
+                </div>
+            </div>
+
+            <div id="angry-state" class="hidden-element">
+                <div class="angry-reaction-container">
+                    <span class="angry-badge">HAWWW! 😱💔</span>
+                    <h2 class="script-heading angry-title">How Could You Say NO?! 😡😭</h2>
+                    <p class="angry-subtext">"Dudu &amp; Bubu are super angry and heartbroken with you! Look at their
+                        tears! 🥺💔"</p>
+
+                    <div class="gif-card angry-card" id="angry-gif-box">
+                        <img src="Gif/bubu_angry.gif" alt="Angry Bubu Dudu" class="main-reaction-gif"
+                            id="angry-gif-image" loading="lazy" decoding="async">
+                        <div class="reaction-mood-switcher">
+                            <button class="mood-pill active" id="mood-angry-btn" onclick="setReactionMood('angry')">Angry
+                                Bubu 😤</button>
+                            <button class="mood-pill" id="mood-sad-btn" onclick="setReactionMood('sad')">Crying Dudu
+                                😭</button>
+                        </div>
+                    </div>
+
+                    <div class="angry-action-buttons">
+                        <button class="btn-yes apologize-btn" onclick="acceptProposal(event)">
+                            <i class="fa-solid fa-heart-pulse"></i> Acha Sorry Baba! YES I LOVE YOU! 💖🥺
+                        </button>
+                        <button class="btn-secondary retry-dodge-btn" onclick="retryDodgeGame()">
+                            <i class="fa-solid fa-rotate-left"></i> Give me another chance to catch "No" 🏃
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="success-state" class="hidden-element">
+                <h2 class="script-heading accent-pink">✨ Yayyyyyy! I Love You! ✨</h2>
+                <p class="success-subtext">"I knew you'd say yes! You are officially mine forever, Ananya! 💖💑"</p>
+                <div class="gif-card success-card">
+                    <img src="https://media.tenor.com/eHHT6gj6v60AAAAj/bubu-dudu.gif" alt="Bear Kisses"
+                        class="main-reaction-gif" loading="lazy" decoding="async"
+                        onerror="this.src='Gif/image copy.gif'">
+                </div>
+                <button class="btn-primary" onclick="scrollToSection('final-surprise', event)"
+                    style="margin-top: 25px;">
+                    Unlock The Grand Finale <i class="fa-solid fa-ring"></i>
+                </button>
+            </div>
+        </section>
+
+        <!-- =========================================
+             11. GRAND FINALE: STARLIGHT PROMISE & VELVET RING VAULT
+             ========================================= -->
+        <section id="final-surprise" class="finale-section">
+            <!-- Starry Night Backdrop -->
+            <div class="finale-stars" aria-hidden="true"></div>
+            <div class="finale-shooting-star s-one" aria-hidden="true"></div>
+            <div class="finale-shooting-star s-two" aria-hidden="true"></div>
+            <div class="finale-aurora" aria-hidden="true"></div>
+
+            <div class="finale-inner">
+                <span class="finale-eyebrow reveal">
+                    <i class="fa-solid fa-star"></i> Grand Finale • Under The Stars
+                </span>
+                <h2 class="finale-title reveal">The Constellation of Us</h2>
+                <p class="finale-subtitle reveal" id="finale-subtitle">
+                    Light the 3 promise stars — or tap the velvet vault — to reveal the ring &amp; vow sealed just for
+                    you.
+                </p>
+
+                <!-- Interactive 3 Promise Stars -->
+                <div class="promise-stars-row reveal" id="promise-stars-row">
+                    <button class="promise-star" data-star="0" onclick="lightPromiseStar(0, event)">
+                        <span class="star-orb"><i class="fa-solid fa-star"></i></span>
+                        <span class="star-label">My Best Friend</span>
+                    </button>
+                    <button class="promise-star" data-star="1" onclick="lightPromiseStar(1, event)">
+                        <span class="star-orb"><i class="fa-solid fa-heart"></i></span>
+                        <span class="star-label">My Safe Place</span>
+                    </button>
+                    <button class="promise-star" data-star="2" onclick="lightPromiseStar(2, event)">
+                        <span class="star-orb"><i class="fa-solid fa-infinity"></i></span>
+                        <span class="star-label">My Forever</span>
+                    </button>
+                </div>
+
+                <!-- 3D Velvet Ring Box Stage -->
+                <div class="vault-stage reveal">
+                    <div class="vault-light-beams" id="vault-light-beams" aria-hidden="true"></div>
+                    <div class="vault-orbit-ring" aria-hidden="true"></div>
+
+                    <div class="ring-vault" id="ring-vault" onclick="openRingVault()" role="button" tabindex="0"
+                        aria-label="Open velvet ring box">
+                        <!-- Rising Diamond Ring -->
+                        <div class="rising-ring" id="rising-ring" aria-hidden="true">
+                            <span class="ring-halo"></span>
+                            <span class="ring-emoji">💍</span>
+                            <span class="ring-spark rs1">✦</span>
+                            <span class="ring-spark rs2">✦</span>
+                            <span class="ring-spark rs3">✧</span>
+                        </div>
+
+                        <!-- Hinged Velvet Lid -->
+                        <div class="vault-lid">
+                            <span class="vault-lid-band"></span>
+                            <span class="vault-lid-crest"><i class="fa-solid fa-heart"></i></span>
+                        </div>
+
+                        <!-- Velvet Base Box -->
+                        <div class="vault-base">
+                            <span class="vault-cushion"></span>
+                            <span class="vault-clasp"></span>
+                        </div>
+                    </div>
+
+                    <div class="vault-pedestal" aria-hidden="true"></div>
+                    <button class="vault-cta-btn" id="vault-cta-btn" onclick="openRingVault()">
+                        <i class="fa-solid fa-key"></i> Open Our Forever Vault
+                    </button>
+                </div>
+
+                <!-- Gilded Keepsake Certificate of Forever -->
+                <div class="forever-certificate" id="forever-certificate" aria-hidden="true">
+                    <div class="cert-border">
+                        <span class="cert-corner c-tl">❦</span>
+                        <span class="cert-corner c-tr">❦</span>
+                        <span class="cert-corner c-bl">❦</span>
+                        <span class="cert-corner c-br">❦</span>
+
+                        <p class="cert-kicker">CERTIFICATE OF FOREVER</p>
+                        <h3 class="cert-question">Will you marry me, Ananya?</h3>
+                        <p class="cert-body">
+                            Through every sunrise, every silly laugh, every midnight talk, and every quiet moment in
+                            between — I choose <strong>you</strong>, today and in every lifetime after.
+                        </p>
+
+                        <div class="cert-meta">
+                            <div>
+                                <span class="cert-meta-label">Promised To</span>
+                                <span class="cert-meta-val">Ananya ❤️</span>
+                            </div>
+                            <div>
+                                <span class="cert-meta-label">Valid Until</span>
+                                <span class="cert-meta-val">Infinity &amp; Beyond</span>
+                            </div>
+                            <div>
+                                <span class="cert-meta-label">Sealed On</span>
+                                <span class="cert-meta-val" id="cert-date">—</span>
+                            </div>
+                        </div>
+
+                        <div class="cert-seal" id="cert-seal" aria-hidden="true">
+                            <i class="fa-solid fa-heart"></i>
+                            <span>SEALED<br>YES</span>
+                        </div>
+
+                        <div class="cert-actions">
+                            <button class="cert-btn-yes" id="cert-btn-yes" onclick="sealCertificateYes(event)">
+                                <i class="fa-solid fa-heart-pulse"></i> Stamp "YES, Forever" 💍
+                            </button>
+                            <button class="cert-btn-dl" onclick="downloadForeverCertificate()">
+                                <i class="fa-solid fa-download"></i> Save Certificate
+                            </button>
+                            <button class="cert-btn-replay" onclick="replayFinale()">
+                                <i class="fa-solid fa-rotate-left"></i> Replay
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Made with all my heart for <strong>Ananya</strong>.</p>
+        <p class="tiny-heart">♡</p>
+    </footer>
+
+    <!-- Floating Audio Controls (Bottom-Left Safe Area) -->
+    <div class="floating-audio-dock">
+        <div class="pill-music-player" id="music-toggle" onclick="toggleMusic()" role="button" tabindex="0"
+            aria-label="Toggle uploaded love song">
+            <div class="play-circle">
+                <i class="fa-solid fa-play" id="music-icon"></i>
+            </div>
+            <div class="track-info">
+                <span class="track-title">Our Song</span>
+                <span class="track-sub" id="track-sub">Opens with letter</span>
+            </div>
+            <div class="eq-bars" id="eq-bars" aria-hidden="true">
+                <span></span><span></span><span></span>
+            </div>
+            <div class="volume-icon">
+                <i class="fa-solid fa-volume-xmark" id="volume-icon"></i>
+            </div>
+        </div>
+
+        <button class="sfx-pill" id="sfx-toggle" onclick="toggleSfx()" title="Toggle sound effects"
+            aria-label="Toggle sound effects">
+            <i class="fa-solid fa-bell" id="sfx-icon"></i>
+            <span>SFX</span>
+        </button>
+    </div>
+
+    <!-- Uploaded Music Track Only -->
+    <audio id="bg-music" loop preload="auto">
+        <source src="music/gift.mp3" type="audio/mpeg">
+    </audio>
+
+    <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
